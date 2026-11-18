@@ -1,0 +1,287 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:43:48.085491Z",
+    "response_time_in_seconds": 0.16,
+    "rate_limit": "No",
+    "number_of_records": 36,
+    "query_parameters_used": {
+      "entity_code": [
+        "AUS"
+      ],
+      "start_date": [
+        "2023-01-01"
+      ],
+      "end_date": [
+        "2025-12-01"
+      ]
+    },
+    "available_metrics": [
+      "emissions_intensity_gco2_per_kwh"
+    ],
+    "query_value_range": {
+      "date": {
+        "min": "2023-01-01",
+        "max": "2025-12-01"
+      },
+      "emissions_intensity_gco2_per_kwh": {
+        "min": 469.82,
+        "max": 661.44
+      }
+    },
+    "query_all_dates_value_range": {}
+  },
+  "data": [
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "emissions_intensity_gco2_per_kwh": 574.68
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "emissions_intensity_gco2_per_kwh": 580.74
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "emissions_intensity_gco2_per_kwh": 605.33
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "emissions_intensity_gco2_per_kwh": 603.6
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "emissions_intensity_gco2_per_kwh": 615.37
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "emissions_intensity_gco2_per_kwh": 603.69
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "emissions_intensity_gco2_per_kwh": 599.52
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "emissions_intensity_gco2_per_kwh": 593.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "emissions_intensity_gco2_per_kwh": 548.83
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "emissions_intensity_gco2_per_kwh": 523.63
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "emissions_intensity_gco2_per_kwh": 549.97
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "emissions_intensity_gco2_per_kwh": 545.05
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "emissions_intensity_gco2_per_kwh": 571.67
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "emissions_intensity_gco2_per_kwh": 576.46
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "emissions_intensity_gco2_per_kwh": 576.57
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "emissions_intensity_gco2_per_kwh": 597.71
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "emissions_intensity_gco2_per_kwh": 636.8
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "emissions_intensity_gco2_per_kwh": 661.44
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "emissions_intensity_gco2_per_kwh": 616.18
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "emissions_intensity_gco2_per_kwh": 578.09
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "emissions_intensity_gco2_per_kwh": 518.36
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "emissions_intensity_gco2_per_kwh": 503.14
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "emissions_intensity_gco2_per_kwh": 519.01
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "emissions_intensity_gco2_per_kwh": 519.23
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "emissions_intensity_gco2_per_kwh": 531.38
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "emissions_intensity_gco2_per_kwh": 530.57
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "emissions_intensity_gco2_per_kwh": 562.39
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "emissions_intensity_gco2_per_kwh": 570.65
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "emissions_intensity_gco2_per_kwh": 584.27
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "emissions_intensity_gco2_per_kwh": 602.21
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "emissions_intensity_gco2_per_kwh": 581.83
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "emissions_intensity_gco2_per_kwh": 563.92
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "emissions_intensity_gco2_per_kwh": 489.45
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "emissions_intensity_gco2_per_kwh": 476.1
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "emissions_intensity_gco2_per_kwh": 469.82
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "emissions_intensity_gco2_per_kwh": 471.79
+    }
+  ]
+}

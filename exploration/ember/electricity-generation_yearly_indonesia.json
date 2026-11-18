@@ -1,0 +1,520 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:34:38.994449Z",
+    "response_time_in_seconds": 0.261,
+    "rate_limit": "No",
+    "number_of_records": 48,
+    "query_parameters_used": {
+      "entity": [
+        "Indonesia"
+      ],
+      "start_date": [
+        "2023"
+      ],
+      "end_date": [
+        "2025"
+      ]
+    },
+    "available_metrics": [
+      "generation_twh",
+      "share_of_generation_pct"
+    ],
+    "query_value_range": {
+      "date": {
+        "min": "2023",
+        "max": "2025"
+      },
+      "generation_twh": {
+        "min": 0.38,
+        "max": 529.17
+      },
+      "share_of_generation_pct": {
+        "min": 0.07,
+        "max": 100.19
+      }
+    },
+    "query_all_dates_value_range": {}
+  },
+  "data": [
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 22.48,
+      "share_of_generation_pct": 4.74
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Clean",
+      "is_aggregate_series": true,
+      "generation_twh": 71.61,
+      "share_of_generation_pct": 15.1
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 324.38,
+      "share_of_generation_pct": 68.38
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Demand",
+      "is_aggregate_series": true,
+      "generation_twh": 475.28,
+      "share_of_generation_pct": 100.19
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Fossil",
+      "is_aggregate_series": true,
+      "generation_twh": 402.78,
+      "share_of_generation_pct": 84.9
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 65.62,
+      "share_of_generation_pct": 13.83
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 30.92,
+      "share_of_generation_pct": 6.52
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Hydro, bioenergy and other renewables",
+      "is_aggregate_series": true,
+      "generation_twh": 70.35,
+      "share_of_generation_pct": 14.83
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 0.89,
+      "share_of_generation_pct": 0.19
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 12.78,
+      "share_of_generation_pct": 2.69
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 16.94,
+      "share_of_generation_pct": 3.57
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Renewables",
+      "is_aggregate_series": true,
+      "generation_twh": 71.61,
+      "share_of_generation_pct": 15.1
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 0.78,
+      "share_of_generation_pct": 0.16
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Total generation",
+      "is_aggregate_series": true,
+      "generation_twh": 474.39,
+      "share_of_generation_pct": 100.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 0.48,
+      "share_of_generation_pct": 0.1
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Wind and solar",
+      "is_aggregate_series": true,
+      "generation_twh": 1.26,
+      "share_of_generation_pct": 0.27
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 23.17,
+      "share_of_generation_pct": 4.57
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Clean",
+      "is_aggregate_series": true,
+      "generation_twh": 75.18,
+      "share_of_generation_pct": 14.82
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 347.09,
+      "share_of_generation_pct": 68.42
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Demand",
+      "is_aggregate_series": true,
+      "generation_twh": 508.22,
+      "share_of_generation_pct": 100.19
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Fossil",
+      "is_aggregate_series": true,
+      "generation_twh": 432.08,
+      "share_of_generation_pct": 85.18
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 71.68,
+      "share_of_generation_pct": 14.13
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 33.35,
+      "share_of_generation_pct": 6.58
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Hydro, bioenergy and other renewables",
+      "is_aggregate_series": true,
+      "generation_twh": 73.29,
+      "share_of_generation_pct": 14.45
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 0.96,
+      "share_of_generation_pct": 0.19
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 13.32,
+      "share_of_generation_pct": 2.62
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 16.77,
+      "share_of_generation_pct": 3.31
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Renewables",
+      "is_aggregate_series": true,
+      "generation_twh": 75.18,
+      "share_of_generation_pct": 14.82
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 1.42,
+      "share_of_generation_pct": 0.28
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Total generation",
+      "is_aggregate_series": true,
+      "generation_twh": 507.26,
+      "share_of_generation_pct": 100.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 0.47,
+      "share_of_generation_pct": 0.09
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Wind and solar",
+      "is_aggregate_series": true,
+      "generation_twh": 1.89,
+      "share_of_generation_pct": 0.37
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 28.2,
+      "share_of_generation_pct": 5.34
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Clean",
+      "is_aggregate_series": true,
+      "generation_twh": 83.49,
+      "share_of_generation_pct": 15.81
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 366.46,
+      "share_of_generation_pct": 69.38
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Demand",
+      "is_aggregate_series": true,
+      "generation_twh": 529.17,
+      "share_of_generation_pct": 100.18
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Fossil",
+      "is_aggregate_series": true,
+      "generation_twh": 444.71,
+      "share_of_generation_pct": 84.19
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 61.34,
+      "share_of_generation_pct": 11.61
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 35.57,
+      "share_of_generation_pct": 6.73
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Hydro, bioenergy and other renewables",
+      "is_aggregate_series": true,
+      "generation_twh": 81.52,
+      "share_of_generation_pct": 15.43
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 0.96,
+      "share_of_generation_pct": 0.18
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 16.91,
+      "share_of_generation_pct": 3.2
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 17.75,
+      "share_of_generation_pct": 3.36
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Renewables",
+      "is_aggregate_series": true,
+      "generation_twh": 83.49,
+      "share_of_generation_pct": 15.81
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 1.59,
+      "share_of_generation_pct": 0.3
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Total generation",
+      "is_aggregate_series": true,
+      "generation_twh": 528.21,
+      "share_of_generation_pct": 100.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 0.38,
+      "share_of_generation_pct": 0.07
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Wind and solar",
+      "is_aggregate_series": true,
+      "generation_twh": 1.98,
+      "share_of_generation_pct": 0.37
+    }
+  ]
+}

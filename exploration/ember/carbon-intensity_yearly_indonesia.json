@@ -1,0 +1,56 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:34:41.222854Z",
+    "response_time_in_seconds": 0.135,
+    "rate_limit": "No",
+    "number_of_records": 3,
+    "query_parameters_used": {
+      "entity": [
+        "Indonesia"
+      ],
+      "start_date": [
+        "2023"
+      ],
+      "end_date": [
+        "2025"
+      ]
+    },
+    "available_metrics": [
+      "emissions_intensity_gco2_per_kwh"
+    ],
+    "query_value_range": {
+      "date": {
+        "min": "2023",
+        "max": "2025"
+      },
+      "emissions_intensity_gco2_per_kwh": {
+        "min": 705.33,
+        "max": 710.47
+      }
+    },
+    "query_all_dates_value_range": {}
+  },
+  "data": [
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "emissions_intensity_gco2_per_kwh": 710.47
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "emissions_intensity_gco2_per_kwh": 710.36
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "emissions_intensity_gco2_per_kwh": 705.33
+    }
+  ]
+}

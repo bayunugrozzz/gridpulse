@@ -1,0 +1,64 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:34:42.262867Z",
+    "response_time_in_seconds": 0.148,
+    "rate_limit": "No",
+    "number_of_records": 3,
+    "query_parameters_used": {
+      "entity": [
+        "Indonesia"
+      ],
+      "start_date": [
+        "2023"
+      ],
+      "end_date": [
+        "2025"
+      ]
+    },
+    "available_metrics": [
+      "demand_twh",
+      "demand_kwh_per_capita"
+    ],
+    "query_value_range": {
+      "date": {
+        "min": "2023",
+        "max": "2025"
+      },
+      "demand_twh": {
+        "min": 475.28,
+        "max": 529.17
+      },
+      "demand_kwh_per_capita": {
+        "min": 1690.25,
+        "max": 1852.05
+      }
+    },
+    "query_all_dates_value_range": {}
+  },
+  "data": [
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "demand_twh": 475.28,
+      "demand_kwh_per_capita": 1690.25
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "demand_twh": 508.22,
+      "demand_kwh_per_capita": 1792.74
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "demand_twh": 529.17,
+      "demand_kwh_per_capita": 1852.05
+    }
+  ]
+}

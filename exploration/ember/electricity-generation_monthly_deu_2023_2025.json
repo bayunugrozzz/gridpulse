@@ -1,0 +1,3643 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:43:49.400231Z",
+    "response_time_in_seconds": 0.442,
+    "rate_limit": "No",
+    "number_of_records": 360,
+    "query_parameters_used": {
+      "entity_code": [
+        "DEU"
+      ],
+      "start_date": [
+        "2023-01-01"
+      ],
+      "end_date": [
+        "2025-12-01"
+      ],
+      "is_aggregate_series": [
+        "false"
+      ]
+    },
+    "available_metrics": [
+      "generation_twh",
+      "share_of_generation_pct"
+    ],
+    "query_value_range": {
+      "date": {
+        "min": "2023-01-01",
+        "max": "2025-12-01"
+      },
+      "generation_twh": {
+        "min": -3.73,
+        "max": 19.02
+      },
+      "share_of_generation_pct": {
+        "min": -7.78,
+        "max": 41.87
+      }
+    },
+    "query_all_dates_value_range": {}
+  },
+  "data": [
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.76,
+      "share_of_generation_pct": 7.85
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 13.64,
+      "share_of_generation_pct": 28.46
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 7.2,
+      "share_of_generation_pct": 15.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.37,
+      "share_of_generation_pct": 2.86
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": -3.73,
+      "share_of_generation_pct": -7.78
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 1.73,
+      "share_of_generation_pct": 3.61
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.46,
+      "share_of_generation_pct": 5.13
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 1.17,
+      "share_of_generation_pct": 2.45
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 16.57,
+      "share_of_generation_pct": 34.58
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.43,
+      "share_of_generation_pct": 7.75
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 13.75,
+      "share_of_generation_pct": 31.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 7.31,
+      "share_of_generation_pct": 16.5
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.09,
+      "share_of_generation_pct": 2.46
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": -3.0,
+      "share_of_generation_pct": -6.78
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 1.9,
+      "share_of_generation_pct": 4.28
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.38,
+      "share_of_generation_pct": 5.38
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 2.74,
+      "share_of_generation_pct": 6.18
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 11.7,
+      "share_of_generation_pct": 26.4
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.75,
+      "share_of_generation_pct": 8.13
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 11.25,
+      "share_of_generation_pct": 24.4
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 6.74,
+      "share_of_generation_pct": 14.63
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.3,
+      "share_of_generation_pct": 2.82
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": -2.29,
+      "share_of_generation_pct": -4.97
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 2.13,
+      "share_of_generation_pct": 4.62
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.72,
+      "share_of_generation_pct": 5.9
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 4.2,
+      "share_of_generation_pct": 9.12
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 13.99,
+      "share_of_generation_pct": 30.34
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.55,
+      "share_of_generation_pct": 9.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 9.46,
+      "share_of_generation_pct": 24.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 5.62,
+      "share_of_generation_pct": 14.26
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.4,
+      "share_of_generation_pct": 3.55
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 0.12,
+      "share_of_generation_pct": 0.31
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.96,
+      "share_of_generation_pct": 2.45
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.35,
+      "share_of_generation_pct": 5.97
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 6.06,
+      "share_of_generation_pct": 15.38
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 10.0,
+      "share_of_generation_pct": 25.36
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.55,
+      "share_of_generation_pct": 9.86
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 6.46,
+      "share_of_generation_pct": 17.98
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.85,
+      "share_of_generation_pct": 13.48
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 2.07,
+      "share_of_generation_pct": 5.76
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 3.05,
+      "share_of_generation_pct": 8.48
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.26,
+      "share_of_generation_pct": 6.28
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 8.7,
+      "share_of_generation_pct": 24.21
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 8.05,
+      "share_of_generation_pct": 22.4
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.28,
+      "share_of_generation_pct": 9.49
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 6.95,
+      "share_of_generation_pct": 20.14
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.87,
+      "share_of_generation_pct": 14.12
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.98,
+      "share_of_generation_pct": 5.74
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 3.7,
+      "share_of_generation_pct": 10.71
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 1.87,
+      "share_of_generation_pct": 5.42
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 9.58,
+      "share_of_generation_pct": 27.77
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 5.97,
+      "share_of_generation_pct": 17.3
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.32,
+      "share_of_generation_pct": 9.12
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 5.84,
+      "share_of_generation_pct": 16.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.64,
+      "share_of_generation_pct": 12.76
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.9,
+      "share_of_generation_pct": 5.21
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 3.11,
+      "share_of_generation_pct": 8.55
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.23,
+      "share_of_generation_pct": 6.12
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.02
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 8.41,
+      "share_of_generation_pct": 23.1
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 10.06,
+      "share_of_generation_pct": 27.63
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.38,
+      "share_of_generation_pct": 9.96
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 7.31,
+      "share_of_generation_pct": 21.52
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.97,
+      "share_of_generation_pct": 14.65
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.97,
+      "share_of_generation_pct": 5.8
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 5.46,
+      "share_of_generation_pct": 16.07
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.21,
+      "share_of_generation_pct": 6.5
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.02
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 7.24,
+      "share_of_generation_pct": 21.31
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 6.87,
+      "share_of_generation_pct": 20.23
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.24,
+      "share_of_generation_pct": 9.39
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 8.59,
+      "share_of_generation_pct": 24.9
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.55,
+      "share_of_generation_pct": 13.19
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.75,
+      "share_of_generation_pct": 5.07
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 4.25,
+      "share_of_generation_pct": 12.31
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.41,
+      "share_of_generation_pct": 6.99
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 7.34,
+      "share_of_generation_pct": 21.27
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 6.61,
+      "share_of_generation_pct": 19.17
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.44,
+      "share_of_generation_pct": 8.53
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 9.57,
+      "share_of_generation_pct": 23.75
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 5.47,
+      "share_of_generation_pct": 13.56
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.36,
+      "share_of_generation_pct": 3.36
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 1.12,
+      "share_of_generation_pct": 2.78
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.53,
+      "share_of_generation_pct": 6.27
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 3.81,
+      "share_of_generation_pct": 9.46
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 14.13,
+      "share_of_generation_pct": 35.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.45,
+      "share_of_generation_pct": 7.98
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 10.87,
+      "share_of_generation_pct": 25.11
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 6.41,
+      "share_of_generation_pct": 14.82
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.77,
+      "share_of_generation_pct": 4.09
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": -0.4,
+      "share_of_generation_pct": -0.93
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.54,
+      "share_of_generation_pct": 5.88
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 1.76,
+      "share_of_generation_pct": 4.07
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 16.46,
+      "share_of_generation_pct": 38.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.54,
+      "share_of_generation_pct": 7.79
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 10.52,
+      "share_of_generation_pct": 23.16
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 6.8,
+      "share_of_generation_pct": 14.97
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.77,
+      "share_of_generation_pct": 3.9
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": -2.76,
+      "share_of_generation_pct": -6.08
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.68,
+      "share_of_generation_pct": 5.9
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 1.08,
+      "share_of_generation_pct": 2.37
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 19.02,
+      "share_of_generation_pct": 41.87
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.64,
+      "share_of_generation_pct": 7.62
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 10.38,
+      "share_of_generation_pct": 21.75
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 8.7,
+      "share_of_generation_pct": 18.24
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.94,
+      "share_of_generation_pct": 4.07
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": -1.6,
+      "share_of_generation_pct": -3.35
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.6,
+      "share_of_generation_pct": 5.44
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 2.11,
+      "share_of_generation_pct": 4.42
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 18.33,
+      "share_of_generation_pct": 38.42
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.46,
+      "share_of_generation_pct": 8.18
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 8.3,
+      "share_of_generation_pct": 19.6
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 6.74,
+      "share_of_generation_pct": 15.93
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.75,
+      "share_of_generation_pct": 4.13
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": -0.22,
+      "share_of_generation_pct": -0.52
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.44,
+      "share_of_generation_pct": 5.77
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 3.01,
+      "share_of_generation_pct": 7.12
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 16.6,
+      "share_of_generation_pct": 39.23
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.74,
+      "share_of_generation_pct": 9.05
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 8.61,
+      "share_of_generation_pct": 20.84
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 6.91,
+      "share_of_generation_pct": 16.72
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.79,
+      "share_of_generation_pct": 4.34
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 1.7,
+      "share_of_generation_pct": 4.11
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.59,
+      "share_of_generation_pct": 6.27
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.02,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 5.72,
+      "share_of_generation_pct": 13.84
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 11.95,
+      "share_of_generation_pct": 28.91
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.46,
+      "share_of_generation_pct": 9.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 5.78,
+      "share_of_generation_pct": 15.02
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 5.93,
+      "share_of_generation_pct": 15.4
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.8,
+      "share_of_generation_pct": 4.67
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 2.33,
+      "share_of_generation_pct": 6.06
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.28,
+      "share_of_generation_pct": 5.92
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 7.53,
+      "share_of_generation_pct": 19.56
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 11.69,
+      "share_of_generation_pct": 30.38
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.46,
+      "share_of_generation_pct": 9.66
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 5.67,
+      "share_of_generation_pct": 15.8
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 5.02,
+      "share_of_generation_pct": 14.01
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 2.14,
+      "share_of_generation_pct": 5.96
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 3.42,
+      "share_of_generation_pct": 9.53
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.12,
+      "share_of_generation_pct": 5.92
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 9.74,
+      "share_of_generation_pct": 27.15
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 7.7,
+      "share_of_generation_pct": 21.48
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.27,
+      "share_of_generation_pct": 9.25
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 6.45,
+      "share_of_generation_pct": 18.22
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.57,
+      "share_of_generation_pct": 12.92
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 2.07,
+      "share_of_generation_pct": 5.84
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 3.57,
+      "share_of_generation_pct": 10.07
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 1.85,
+      "share_of_generation_pct": 5.23
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.02
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 9.94,
+      "share_of_generation_pct": 28.08
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 7.24,
+      "share_of_generation_pct": 20.45
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.29,
+      "share_of_generation_pct": 9.11
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 6.33,
+      "share_of_generation_pct": 17.51
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.47,
+      "share_of_generation_pct": 12.38
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 2.23,
+      "share_of_generation_pct": 6.18
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 4.31,
+      "share_of_generation_pct": 11.92
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.24,
+      "share_of_generation_pct": 6.2
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.02
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 10.44,
+      "share_of_generation_pct": 28.89
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 7.12,
+      "share_of_generation_pct": 19.71
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.22,
+      "share_of_generation_pct": 9.12
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 7.0,
+      "share_of_generation_pct": 19.8
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.52,
+      "share_of_generation_pct": 12.79
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.84,
+      "share_of_generation_pct": 5.22
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 4.29,
+      "share_of_generation_pct": 12.13
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.18,
+      "share_of_generation_pct": 6.18
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 10.04,
+      "share_of_generation_pct": 28.4
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 6.52,
+      "share_of_generation_pct": 18.46
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.14,
+      "share_of_generation_pct": 8.57
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 7.34,
+      "share_of_generation_pct": 20.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.7,
+      "share_of_generation_pct": 12.82
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.73,
+      "share_of_generation_pct": 4.71
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 2.61,
+      "share_of_generation_pct": 7.11
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.19,
+      "share_of_generation_pct": 5.96
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 7.33,
+      "share_of_generation_pct": 19.98
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 10.25,
+      "share_of_generation_pct": 27.94
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.48,
+      "share_of_generation_pct": 9.05
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 9.94,
+      "share_of_generation_pct": 25.85
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 5.72,
+      "share_of_generation_pct": 14.88
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.98,
+      "share_of_generation_pct": 5.16
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 3.39,
+      "share_of_generation_pct": 8.81
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.31,
+      "share_of_generation_pct": 6.01
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 4.42,
+      "share_of_generation_pct": 11.48
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 10.59,
+      "share_of_generation_pct": 27.54
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.55,
+      "share_of_generation_pct": 8.43
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 11.43,
+      "share_of_generation_pct": 27.14
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 8.66,
+      "share_of_generation_pct": 20.56
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.42,
+      "share_of_generation_pct": 3.38
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 1.18,
+      "share_of_generation_pct": 2.8
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.4,
+      "share_of_generation_pct": 5.7
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 2.31,
+      "share_of_generation_pct": 5.48
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 12.33,
+      "share_of_generation_pct": 29.28
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.68,
+      "share_of_generation_pct": 8.44
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 9.71,
+      "share_of_generation_pct": 22.25
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 8.28,
+      "share_of_generation_pct": 18.97
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.58,
+      "share_of_generation_pct": 3.61
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": -0.18,
+      "share_of_generation_pct": -0.41
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.57,
+      "share_of_generation_pct": 5.9
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.02,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 1.81,
+      "share_of_generation_pct": 4.14
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 15.99,
+      "share_of_generation_pct": 36.65
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.62,
+      "share_of_generation_pct": 7.96
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 10.41,
+      "share_of_generation_pct": 22.88
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 9.58,
+      "share_of_generation_pct": 21.05
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.54,
+      "share_of_generation_pct": 3.38
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 0.08,
+      "share_of_generation_pct": 0.17
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.41,
+      "share_of_generation_pct": 5.29
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.02,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 2.55,
+      "share_of_generation_pct": 5.61
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 15.38,
+      "share_of_generation_pct": 33.8
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.36,
+      "share_of_generation_pct": 8.22
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 11.28,
+      "share_of_generation_pct": 27.6
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 9.28,
+      "share_of_generation_pct": 22.71
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.29,
+      "share_of_generation_pct": 3.16
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 1.09,
+      "share_of_generation_pct": 2.66
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.21,
+      "share_of_generation_pct": 5.4
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.02,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 4.12,
+      "share_of_generation_pct": 10.09
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 9.32,
+      "share_of_generation_pct": 22.79
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.53,
+      "share_of_generation_pct": 8.43
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 10.45,
+      "share_of_generation_pct": 24.99
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 7.64,
+      "share_of_generation_pct": 18.27
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.14,
+      "share_of_generation_pct": 2.74
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 1.72,
+      "share_of_generation_pct": 4.12
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.35,
+      "share_of_generation_pct": 5.61
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.02,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 8.25,
+      "share_of_generation_pct": 19.72
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 8.46,
+      "share_of_generation_pct": 20.21
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.35,
+      "share_of_generation_pct": 8.98
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 7.63,
+      "share_of_generation_pct": 20.42
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 5.54,
+      "share_of_generation_pct": 14.83
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.19,
+      "share_of_generation_pct": 3.18
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 2.36,
+      "share_of_generation_pct": 6.32
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.05,
+      "share_of_generation_pct": 5.5
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 10.61,
+      "share_of_generation_pct": 28.41
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 6.96,
+      "share_of_generation_pct": 18.65
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.3,
+      "share_of_generation_pct": 8.69
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 4.95,
+      "share_of_generation_pct": 13.05
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.68,
+      "share_of_generation_pct": 12.34
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.39,
+      "share_of_generation_pct": 3.66
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 1.6,
+      "share_of_generation_pct": 4.2
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.03,
+      "share_of_generation_pct": 5.35
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 11.98,
+      "share_of_generation_pct": 31.57
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 9.6,
+      "share_of_generation_pct": 25.31
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.18,
+      "share_of_generation_pct": 8.33
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 4.81,
+      "share_of_generation_pct": 12.62
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.07,
+      "share_of_generation_pct": 10.66
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.58,
+      "share_of_generation_pct": 4.14
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 0.84,
+      "share_of_generation_pct": 2.19
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 1.83,
+      "share_of_generation_pct": 4.81
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.02
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 12.28,
+      "share_of_generation_pct": 32.2
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 10.38,
+      "share_of_generation_pct": 27.21
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.25,
+      "share_of_generation_pct": 8.77
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 7.63,
+      "share_of_generation_pct": 20.61
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.81,
+      "share_of_generation_pct": 13.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.65,
+      "share_of_generation_pct": 4.45
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 2.91,
+      "share_of_generation_pct": 7.85
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 1.84,
+      "share_of_generation_pct": 4.95
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.02
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 10.41,
+      "share_of_generation_pct": 28.11
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 7.44,
+      "share_of_generation_pct": 20.09
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.21,
+      "share_of_generation_pct": 9.02
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 5.8,
+      "share_of_generation_pct": 16.27
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 4.4,
+      "share_of_generation_pct": 12.35
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.71,
+      "share_of_generation_pct": 4.81
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 3.28,
+      "share_of_generation_pct": 9.19
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 1.82,
+      "share_of_generation_pct": 5.11
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 11.3,
+      "share_of_generation_pct": 31.7
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 7.38,
+      "share_of_generation_pct": 20.72
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.15,
+      "share_of_generation_pct": 8.46
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 6.37,
+      "share_of_generation_pct": 17.11
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 5.09,
+      "share_of_generation_pct": 13.68
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.43,
+      "share_of_generation_pct": 3.84
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 1.6,
+      "share_of_generation_pct": 4.3
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 1.77,
+      "share_of_generation_pct": 4.76
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 7.86,
+      "share_of_generation_pct": 21.12
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 11.52,
+      "share_of_generation_pct": 30.98
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.42,
+      "share_of_generation_pct": 7.91
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 7.86,
+      "share_of_generation_pct": 18.18
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 6.71,
+      "share_of_generation_pct": 15.53
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.32,
+      "share_of_generation_pct": 3.05
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": -0.1,
+      "share_of_generation_pct": -0.22
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.47,
+      "share_of_generation_pct": 5.7
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.01,
+      "share_of_generation_pct": 0.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 4.91,
+      "share_of_generation_pct": 11.36
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 16.53,
+      "share_of_generation_pct": 38.23
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.46,
+      "share_of_generation_pct": 8.34
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 9.73,
+      "share_of_generation_pct": 23.44
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 8.77,
+      "share_of_generation_pct": 21.14
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.28,
+      "share_of_generation_pct": 3.09
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 1.9,
+      "share_of_generation_pct": 4.58
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.57,
+      "share_of_generation_pct": 6.2
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.02,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 3.24,
+      "share_of_generation_pct": 7.81
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 12.42,
+      "share_of_generation_pct": 29.93
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "generation_twh": 3.6,
+      "share_of_generation_pct": 8.47
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "generation_twh": 7.94,
+      "share_of_generation_pct": 18.69
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "generation_twh": 8.74,
+      "share_of_generation_pct": 20.57
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "generation_twh": 1.21,
+      "share_of_generation_pct": 2.85
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "generation_twh": 0.88,
+      "share_of_generation_pct": 2.06
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Nuclear",
+      "is_aggregate_series": false,
+      "generation_twh": 0.0,
+      "share_of_generation_pct": 0.0
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "generation_twh": 2.75,
+      "share_of_generation_pct": 6.47
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "generation_twh": 0.02,
+      "share_of_generation_pct": 0.04
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "generation_twh": 2.46,
+      "share_of_generation_pct": 5.78
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "generation_twh": 15.77,
+      "share_of_generation_pct": 37.13
+    }
+  ]
+}

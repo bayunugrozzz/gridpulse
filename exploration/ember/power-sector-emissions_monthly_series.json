@@ -1,0 +1,32 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:28:33.808112+00:00",
+    "response_time_in_seconds": 0.327,
+    "rate_limit": "No",
+    "number_of_records": 17,
+    "query_options_to_show": "series",
+    "user_data_range": {
+      "min": "Bioenergy",
+      "max": "Wind and solar"
+    }
+  },
+  "options": [
+    "Bioenergy",
+    "Clean",
+    "Coal",
+    "Demand",
+    "Fossil",
+    "Gas",
+    "Hydro",
+    "Hydro, bioenergy and other renewables",
+    "Net imports",
+    "Nuclear",
+    "Other fossil",
+    "Other renewables",
+    "Renewables",
+    "Solar",
+    "Total generation",
+    "Wind",
+    "Wind and solar"
+  ]
+}

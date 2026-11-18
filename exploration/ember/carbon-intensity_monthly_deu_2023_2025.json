@@ -1,0 +1,287 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:43:51.468494Z",
+    "response_time_in_seconds": 0.151,
+    "rate_limit": "No",
+    "number_of_records": 36,
+    "query_parameters_used": {
+      "entity_code": [
+        "DEU"
+      ],
+      "start_date": [
+        "2023-01-01"
+      ],
+      "end_date": [
+        "2025-12-01"
+      ]
+    },
+    "available_metrics": [
+      "emissions_intensity_gco2_per_kwh"
+    ],
+    "query_value_range": {
+      "date": {
+        "min": "2023-01-01",
+        "max": "2025-12-01"
+      },
+      "emissions_intensity_gco2_per_kwh": {
+        "min": 251.44,
+        "max": 456.63
+      }
+    },
+    "query_all_dates_value_range": {}
+  },
+  "data": [
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "emissions_intensity_gco2_per_kwh": 421.37
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "emissions_intensity_gco2_per_kwh": 456.63
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "emissions_intensity_gco2_per_kwh": 387.53
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "emissions_intensity_gco2_per_kwh": 387.41
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "emissions_intensity_gco2_per_kwh": 330.95
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "emissions_intensity_gco2_per_kwh": 350.42
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "emissions_intensity_gco2_per_kwh": 304.56
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "emissions_intensity_gco2_per_kwh": 372.43
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "emissions_intensity_gco2_per_kwh": 402.59
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "emissions_intensity_gco2_per_kwh": 380.58
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "emissions_intensity_gco2_per_kwh": 393.94
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "emissions_intensity_gco2_per_kwh": 373.85
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "emissions_intensity_gco2_per_kwh": 370.64
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "emissions_intensity_gco2_per_kwh": 343.75
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "emissions_intensity_gco2_per_kwh": 367.86
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "emissions_intensity_gco2_per_kwh": 302.31
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "emissions_intensity_gco2_per_kwh": 309.13
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "emissions_intensity_gco2_per_kwh": 323.41
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "emissions_intensity_gco2_per_kwh": 320.82
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "emissions_intensity_gco2_per_kwh": 344.8
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "emissions_intensity_gco2_per_kwh": 340.46
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "emissions_intensity_gco2_per_kwh": 407.78
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "emissions_intensity_gco2_per_kwh": 439.77
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "emissions_intensity_gco2_per_kwh": 384.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "emissions_intensity_gco2_per_kwh": 393.87
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "emissions_intensity_gco2_per_kwh": 451.5
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "emissions_intensity_gco2_per_kwh": 411.45
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "emissions_intensity_gco2_per_kwh": 353.44
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "emissions_intensity_gco2_per_kwh": 268.06
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "emissions_intensity_gco2_per_kwh": 251.44
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "emissions_intensity_gco2_per_kwh": 343.58
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "emissions_intensity_gco2_per_kwh": 299.79
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "emissions_intensity_gco2_per_kwh": 306.84
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "emissions_intensity_gco2_per_kwh": 327.11
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "emissions_intensity_gco2_per_kwh": 408.03
+    },
+    {
+      "entity": "Germany",
+      "entity_code": "DEU",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "emissions_intensity_gco2_per_kwh": 358.85
+    }
+  ]
+}

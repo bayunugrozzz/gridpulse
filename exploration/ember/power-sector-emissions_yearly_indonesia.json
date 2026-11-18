@@ -1,0 +1,520 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:34:40.220477Z",
+    "response_time_in_seconds": 0.258,
+    "rate_limit": "No",
+    "number_of_records": 48,
+    "query_parameters_used": {
+      "entity": [
+        "Indonesia"
+      ],
+      "start_date": [
+        "2023"
+      ],
+      "end_date": [
+        "2025"
+      ]
+    },
+    "available_metrics": [
+      "emissions_mtco2",
+      "share_of_emissions_pct"
+    ],
+    "query_value_range": {
+      "date": {
+        "min": "2023",
+        "max": "2025"
+      },
+      "emissions_mtco2": {
+        "min": 0.0,
+        "max": 372.56
+      },
+      "share_of_emissions_pct": {
+        "min": 0.0,
+        "max": 100.0
+      }
+    },
+    "query_all_dates_value_range": {}
+  },
+  "data": [
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 4.86,
+      "share_of_emissions_pct": 1.44
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Clean",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 6.28,
+      "share_of_emissions_pct": 1.86
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 276.16,
+      "share_of_emissions_pct": 81.94
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Demand",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 337.04,
+      "share_of_emissions_pct": 100.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Fossil",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 330.76,
+      "share_of_emissions_pct": 98.14
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 46.19,
+      "share_of_emissions_pct": 13.71
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.74,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Hydro, bioenergy and other renewables",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 6.23,
+      "share_of_emissions_pct": 1.85
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.41,
+      "share_of_emissions_pct": 2.5
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.64,
+      "share_of_emissions_pct": 0.19
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Renewables",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 6.28,
+      "share_of_emissions_pct": 1.86
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.04,
+      "share_of_emissions_pct": 0.01
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Total generation",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 337.04,
+      "share_of_emissions_pct": 100.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2023",
+      "series": "Wind and solar",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 0.04,
+      "share_of_emissions_pct": 0.01
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 5.01,
+      "share_of_emissions_pct": 1.39
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Clean",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 6.51,
+      "share_of_emissions_pct": 1.81
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 294.61,
+      "share_of_emissions_pct": 81.76
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Demand",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 360.34,
+      "share_of_emissions_pct": 100.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Fossil",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 353.84,
+      "share_of_emissions_pct": 98.19
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 50.46,
+      "share_of_emissions_pct": 14.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.79,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Hydro, bioenergy and other renewables",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 6.43,
+      "share_of_emissions_pct": 1.78
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.76,
+      "share_of_emissions_pct": 2.43
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.63,
+      "share_of_emissions_pct": 0.18
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Renewables",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 6.51,
+      "share_of_emissions_pct": 1.81
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.07,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Total generation",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 360.34,
+      "share_of_emissions_pct": 100.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2024",
+      "series": "Wind and solar",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 0.07,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 6.1,
+      "share_of_emissions_pct": 1.64
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Clean",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 7.69,
+      "share_of_emissions_pct": 2.06
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 310.56,
+      "share_of_emissions_pct": 83.36
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Demand",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 372.56,
+      "share_of_emissions_pct": 100.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Fossil",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 364.87,
+      "share_of_emissions_pct": 97.94
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 43.18,
+      "share_of_emissions_pct": 11.59
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.84,
+      "share_of_emissions_pct": 0.23
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Hydro, bioenergy and other renewables",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 7.61,
+      "share_of_emissions_pct": 2.04
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Net imports",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 11.13,
+      "share_of_emissions_pct": 2.99
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Other renewables",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.67,
+      "share_of_emissions_pct": 0.18
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Renewables",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 7.69,
+      "share_of_emissions_pct": 2.06
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.08,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Total generation",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 372.56,
+      "share_of_emissions_pct": 100.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Indonesia",
+      "entity_code": "IDN",
+      "is_aggregate_entity": false,
+      "date": "2025",
+      "series": "Wind and solar",
+      "is_aggregate_series": true,
+      "emissions_mtco2": 0.08,
+      "share_of_emissions_pct": 0.02
+    }
+  ]
+}

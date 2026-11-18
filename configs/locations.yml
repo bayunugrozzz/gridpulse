@@ -1,0 +1,32 @@
+locations:
+  - location_id: bangkok
+    city: Bangkok
+    country: Thailand
+    entity_code: THA
+    timezone: Asia/Bangkok
+    latitude: 13.7563
+    longitude: 100.5018
+
+  - location_id: manila
+    city: Manila
+    country: Philippines
+    entity_code: PHL
+    timezone: Asia/Manila
+    latitude: 14.5995
+    longitude: 120.9842
+
+  - location_id: sydney
+    city: Sydney
+    country: Australia
+    entity_code: AUS
+    timezone: Australia/Sydney
+    latitude: -33.8688
+    longitude: 151.2093
+
+  - location_id: berlin
+    city: Berlin
+    country: Germany
+    entity_code: DEU
+    timezone: Europe/Berlin
+    latitude: 52.5200
+    longitude: 13.4050

@@ -1,0 +1,287 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:43:48.593281Z",
+    "response_time_in_seconds": 0.159,
+    "rate_limit": "No",
+    "number_of_records": 36,
+    "query_parameters_used": {
+      "entity_code": [
+        "AUS"
+      ],
+      "start_date": [
+        "2023-01-01"
+      ],
+      "end_date": [
+        "2025-12-01"
+      ]
+    },
+    "available_metrics": [
+      "demand_twh"
+    ],
+    "query_value_range": {
+      "date": {
+        "min": "2023-01-01",
+        "max": "2025-12-01"
+      },
+      "demand_twh": {
+        "min": 17.63,
+        "max": 21.95
+      }
+    },
+    "query_all_dates_value_range": {}
+  },
+  "data": [
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "demand_twh": 19.92
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "demand_twh": 18.54
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "demand_twh": 19.74
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "demand_twh": 17.63
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "demand_twh": 19.72
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "demand_twh": 19.78
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "demand_twh": 20.23
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "demand_twh": 19.65
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "demand_twh": 17.99
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "demand_twh": 18.64
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "demand_twh": 18.49
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "demand_twh": 20.08
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "demand_twh": 20.78
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "demand_twh": 20.12
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "demand_twh": 19.98
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "demand_twh": 18.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "demand_twh": 19.6
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "demand_twh": 20.35
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "demand_twh": 21.43
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "demand_twh": 20.0
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "demand_twh": 18.6
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "demand_twh": 18.8
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "demand_twh": 19.14
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "demand_twh": 20.98
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "demand_twh": 21.21
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "demand_twh": 19.51
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "demand_twh": 20.68
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "demand_twh": 18.39
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "demand_twh": 19.66
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "demand_twh": 20.97
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "demand_twh": 21.95
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "demand_twh": 21.28
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "demand_twh": 19.23
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "demand_twh": 19.77
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "demand_twh": 19.57
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "demand_twh": 20.92
+    }
+  ]
+}

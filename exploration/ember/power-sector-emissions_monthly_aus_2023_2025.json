@@ -1,0 +1,2563 @@
+{
+  "stats": {
+    "timestamp": "2026-11-18T04:43:47.196835Z",
+    "response_time_in_seconds": 0.44,
+    "rate_limit": "No",
+    "number_of_records": 252,
+    "query_parameters_used": {
+      "entity_code": [
+        "AUS"
+      ],
+      "start_date": [
+        "2023-01-01"
+      ],
+      "end_date": [
+        "2025-12-01"
+      ],
+      "is_aggregate_series": [
+        "false"
+      ]
+    },
+    "available_metrics": [
+      "emissions_mtco2",
+      "share_of_emissions_pct"
+    ],
+    "query_value_range": {
+      "date": {
+        "min": "2023-01-01",
+        "max": "2025-12-01"
+      },
+      "emissions_mtco2": {
+        "min": 0.0,
+        "max": 11.43
+      },
+      "share_of_emissions_pct": {
+        "min": 0.0,
+        "max": 89.95
+      }
+    },
+    "query_all_dates_value_range": {}
+  },
+  "data": [
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.03
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.18,
+      "share_of_emissions_pct": 88.9
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.01,
+      "share_of_emissions_pct": 8.83
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.24
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.2,
+      "share_of_emissions_pct": 1.77
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-01-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.2
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 9.67,
+      "share_of_emissions_pct": 89.83
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.86,
+      "share_of_emissions_pct": 7.99
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.2
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.03
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.18,
+      "share_of_emissions_pct": 1.72
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-02-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.21
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.48,
+      "share_of_emissions_pct": 87.7
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.25,
+      "share_of_emissions_pct": 10.44
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.23
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.17,
+      "share_of_emissions_pct": 1.41
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-03-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.18
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 9.29,
+      "share_of_emissions_pct": 87.31
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.16,
+      "share_of_emissions_pct": 10.86
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.27
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.03
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.14,
+      "share_of_emissions_pct": 1.34
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-04-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.19
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.39,
+      "share_of_emissions_pct": 85.6
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.55,
+      "share_of_emissions_pct": 12.8
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.04,
+      "share_of_emissions_pct": 0.3
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.06
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.12,
+      "share_of_emissions_pct": 1.03
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-05-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.2
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.05
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.34,
+      "share_of_emissions_pct": 86.58
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.42,
+      "share_of_emissions_pct": 11.91
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.04,
+      "share_of_emissions_pct": 0.32
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.03
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.1,
+      "share_of_emissions_pct": 0.85
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-06-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.62,
+      "share_of_emissions_pct": 87.58
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.32,
+      "share_of_emissions_pct": 10.86
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.04,
+      "share_of_emissions_pct": 0.34
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.12,
+      "share_of_emissions_pct": 0.95
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-07-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.25
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.1
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.04,
+      "share_of_emissions_pct": 86.13
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.39,
+      "share_of_emissions_pct": 11.95
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.04,
+      "share_of_emissions_pct": 0.33
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.03
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.15,
+      "share_of_emissions_pct": 1.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-08-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.21
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.11
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.65,
+      "share_of_emissions_pct": 87.65
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.97,
+      "share_of_emissions_pct": 9.85
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.29
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.18,
+      "share_of_emissions_pct": 1.84
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-09-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.24
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.14
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.78,
+      "share_of_emissions_pct": 89.95
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.7,
+      "share_of_emissions_pct": 7.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.28
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.21,
+      "share_of_emissions_pct": 2.12
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-10-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.29
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.11
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.94,
+      "share_of_emissions_pct": 87.86
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.97,
+      "share_of_emissions_pct": 9.51
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.2,
+      "share_of_emissions_pct": 2.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-11-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.06
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 9.7,
+      "share_of_emissions_pct": 88.62
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.96,
+      "share_of_emissions_pct": 8.74
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.23,
+      "share_of_emissions_pct": 2.1
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2023-12-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.24
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.04
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.58,
+      "share_of_emissions_pct": 89.04
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.01,
+      "share_of_emissions_pct": 8.51
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.18
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.13
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.22,
+      "share_of_emissions_pct": 1.88
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-01-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.21
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.05
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.14,
+      "share_of_emissions_pct": 87.43
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.19,
+      "share_of_emissions_pct": 10.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.21
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.07
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.21,
+      "share_of_emissions_pct": 1.83
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-02-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.19
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.05
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.29,
+      "share_of_emissions_pct": 89.34
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.97,
+      "share_of_emissions_pct": 8.45
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.21
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.01
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.2,
+      "share_of_emissions_pct": 1.73
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-03-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.06
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 9.67,
+      "share_of_emissions_pct": 88.76
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.01,
+      "share_of_emissions_pct": 9.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.25
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.16,
+      "share_of_emissions_pct": 1.46
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-04-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.19
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.05
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.82,
+      "share_of_emissions_pct": 86.7
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.47,
+      "share_of_emissions_pct": 11.77
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.13,
+      "share_of_emissions_pct": 1.05
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-05-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.18
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.06
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 11.43,
+      "share_of_emissions_pct": 84.9
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.85,
+      "share_of_emissions_pct": 13.75
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.07
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.11,
+      "share_of_emissions_pct": 0.84
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-06-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.16
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.08
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 11.24,
+      "share_of_emissions_pct": 85.09
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.77,
+      "share_of_emissions_pct": 13.38
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.23
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.13,
+      "share_of_emissions_pct": 0.97
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-07-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.24
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.09
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 9.9,
+      "share_of_emissions_pct": 85.59
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.44,
+      "share_of_emissions_pct": 12.46
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.23
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.16,
+      "share_of_emissions_pct": 1.35
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-08-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.27
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.14
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.53,
+      "share_of_emissions_pct": 88.52
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.85,
+      "share_of_emissions_pct": 8.78
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.29
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.18,
+      "share_of_emissions_pct": 1.92
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-09-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.33
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.15
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.35,
+      "share_of_emissions_pct": 88.27
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.81,
+      "share_of_emissions_pct": 8.52
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.32
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.04
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.23,
+      "share_of_emissions_pct": 2.42
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-10-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.28
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.13
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.51,
+      "share_of_emissions_pct": 85.64
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.12,
+      "share_of_emissions_pct": 11.3
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.31
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.07
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.23,
+      "share_of_emissions_pct": 2.31
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-11-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.24
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.08
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 9.41,
+      "share_of_emissions_pct": 86.4
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.13,
+      "share_of_emissions_pct": 10.41
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.09
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.28,
+      "share_of_emissions_pct": 2.55
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2024-12-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.23
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.06
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 9.92,
+      "share_of_emissions_pct": 87.99
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.03,
+      "share_of_emissions_pct": 9.1
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.19
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.04
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.27,
+      "share_of_emissions_pct": 2.38
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-01-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.24
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.05
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 9.08,
+      "share_of_emissions_pct": 87.68
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.98,
+      "share_of_emissions_pct": 9.52
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.2
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.24,
+      "share_of_emissions_pct": 2.28
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-02-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.04
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.39,
+      "share_of_emissions_pct": 89.3
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.98,
+      "share_of_emissions_pct": 8.4
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.2
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.0
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.21,
+      "share_of_emissions_pct": 1.8
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-03-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.25
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 9.3,
+      "share_of_emissions_pct": 88.64
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.96,
+      "share_of_emissions_pct": 9.11
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.24
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.18,
+      "share_of_emissions_pct": 1.76
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-04-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.06,
+      "share_of_emissions_pct": 87.6
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.21,
+      "share_of_emissions_pct": 10.51
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.03
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.15,
+      "share_of_emissions_pct": 1.34
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-05-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.24
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.06
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.69,
+      "share_of_emissions_pct": 84.62
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.74,
+      "share_of_emissions_pct": 13.76
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.01
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.13,
+      "share_of_emissions_pct": 1.04
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-06-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.24
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.11
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 11.09,
+      "share_of_emissions_pct": 86.84
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.45,
+      "share_of_emissions_pct": 11.36
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.15,
+      "share_of_emissions_pct": 1.14
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-07-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.04,
+      "share_of_emissions_pct": 0.3
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.12
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 10.28,
+      "share_of_emissions_pct": 85.61
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 1.47,
+      "share_of_emissions_pct": 12.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.22
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.01
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.18,
+      "share_of_emissions_pct": 1.48
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-08-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.28
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.16
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.26,
+      "share_of_emissions_pct": 87.71
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.86,
+      "share_of_emissions_pct": 9.19
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.29
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.01
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.21,
+      "share_of_emissions_pct": 2.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-09-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.04,
+      "share_of_emissions_pct": 0.38
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.2
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.21,
+      "share_of_emissions_pct": 87.27
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.87,
+      "share_of_emissions_pct": 9.2
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.3
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.25,
+      "share_of_emissions_pct": 2.67
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-10-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.35
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.16
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.18,
+      "share_of_emissions_pct": 88.96
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.68,
+      "share_of_emissions_pct": 7.38
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.26
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.02
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.26,
+      "share_of_emissions_pct": 2.87
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-11-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.36
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Bioenergy",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.01,
+      "share_of_emissions_pct": 0.11
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Coal",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 8.66,
+      "share_of_emissions_pct": 87.75
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Gas",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.84,
+      "share_of_emissions_pct": 8.48
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Hydro",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.02,
+      "share_of_emissions_pct": 0.23
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Other fossil",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.0,
+      "share_of_emissions_pct": 0.01
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Solar",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.3,
+      "share_of_emissions_pct": 3.09
+    },
+    {
+      "entity": "Australia",
+      "entity_code": "AUS",
+      "is_aggregate_entity": false,
+      "date": "2025-12-01",
+      "series": "Wind",
+      "is_aggregate_series": false,
+      "emissions_mtco2": 0.03,
+      "share_of_emissions_pct": 0.31
+    }
+  ]
+}

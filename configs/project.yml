@@ -1,0 +1,24 @@
+project:
+  name: gridpulse
+  version: "0.1.0"
+  environment: development
+
+analysis:
+  start_date: "2023-01-01"
+  end_date: "2025-12-31"
+
+architecture:
+  layers:
+    - bronze
+    - silver
+    - gold
+
+storage:
+  bronze: data/bronze
+  silver: data/silver
+  gold: data/gold
+  metadata: data/metadata
+
+logging:
+  level: INFO
+  directory: logs
