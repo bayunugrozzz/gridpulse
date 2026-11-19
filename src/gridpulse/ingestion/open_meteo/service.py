@@ -1,0 +1,58 @@
+import httpx
+import polars as pl
+
+from gridpulse.config.models import (
+    LocationsConfig,
+    OpenMeteoConfig,
+    ProjectConfig,
+)
+from gridpulse.ingestion.open_meteo.client import OpenMeteoClient
+from gridpulse.ingestion.open_meteo.models import (
+    WeatherIngestionResult,
+    WeatherLocationMetadata,
+)
+from gridpulse.ingestion.open_meteo.request import build_request_params
+from gridpulse.ingestion.open_meteo.transformer import (
+    transform_weather_response,
+)
+
+
+def ingest_weather(
+    project_config: ProjectConfig,
+    locations_config: LocationsConfig,
+    source_config: OpenMeteoConfig,
+    http_client: httpx.Client | None = None,
+) -> pl.DataFrame:
+    frames: list[pl.DataFrame] = []
+
+    with OpenMeteoClient(
+        config=source_config,
+        http_client=http_client,
+    ) as client:
+        for location in locations_config.locations:
+            params = build_request_params(
+                source_config=source_config,
+                project_config=project_config,
+                location=location,
+            )
+
+            response = client.fetch(params)
+
+            location_metadata = WeatherLocationMetadata(
+                location_id=location.location_id,
+                city=location.city,
+                country=location.country,
+                entity_code=location.entity_code,
+                timezone=location.timezone,
+                requested_latitude=location.latitude,
+                requested_longitude=location.longitude,
+            )
+
+            result = WeatherIngestionResult(
+                location=location_metadata,
+                response=response,
+            )
+
+            frames.append(transform_weather_response(result))
+
+    return pl.concat(frames, how="vertical")

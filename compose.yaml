@@ -28,7 +28,7 @@ services:
       - minio
     volumes:
       - ./src:/app/src
-      - ./tests:/app/tests:ro
+      - ./tests:/app/tests
       - ./configs:/app/configs:ro
       - ./data:/app/data
       - ./logs:/app/logs
