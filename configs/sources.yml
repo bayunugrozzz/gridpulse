@@ -1,0 +1,26 @@
+sources:
+  open_meteo:
+    base_url: "https://archive-api.open-meteo.com/v1/archive"
+    timeout_seconds: 30
+    max_retries: 3
+    retry_backoff_seconds: 1.0
+    daily_variables:
+      - temperature_2m_mean
+      - temperature_2m_max
+      - temperature_2m_min
+      - relative_humidity_2m_mean
+      - precipitation_sum
+      - wind_speed_10m_max
+      - shortwave_radiation_sum
+      - weather_code
+
+  ember:
+    base_url: "https://api.ember-energy.org/v1"
+    timeout_seconds: 30
+    max_retries: 3
+    retry_backoff_seconds: 1.0
+    datasets:
+      - electricity-generation
+      - power-sector-emissions
+      - carbon-intensity
+      - electricity-demand

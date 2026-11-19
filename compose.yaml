@@ -27,6 +27,8 @@ services:
     depends_on:
       - minio
     volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests:ro
       - ./configs:/app/configs:ro
       - ./data:/app/data
       - ./logs:/app/logs
