@@ -36,6 +36,13 @@ class OpenMeteoClient:
         self,
         params: dict[str, Any],
     ) -> OpenMeteoResponse:
+        response, _ = self.fetch_with_payload(params)
+        return response
+
+    def fetch_with_payload(
+        self,
+        params: dict[str, Any],
+    ) -> tuple[OpenMeteoResponse, bytes]:
         for attempt in range(self.config.max_retries + 1):
             try:
                 response = self._client.get(
@@ -50,17 +57,23 @@ class OpenMeteoClient:
 
                 response.raise_for_status()
 
+                raw_payload = response.content
+
                 try:
                     payload = response.json()
                 except ValueError as exc:
-                    raise OpenMeteoAPIError("Open-Meteo returned invalid JSON") from exc
+                    raise OpenMeteoAPIError(
+                        "Open-Meteo returned invalid JSON"
+                    ) from exc
 
                 try:
-                    return OpenMeteoResponse.model_validate(payload)
+                    validated_response = OpenMeteoResponse.model_validate(payload)
                 except ValidationError as exc:
                     raise OpenMeteoAPIError(
                         "Open-Meteo response validation failed"
                     ) from exc
+
+                return validated_response, raw_payload
 
             except httpx.HTTPStatusError as exc:
                 status_code = exc.response.status_code

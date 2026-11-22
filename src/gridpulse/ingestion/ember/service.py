@@ -21,7 +21,26 @@ def ingest_ember(
     api_key: str,
     http_client: httpx.Client | None = None,
 ) -> dict[EmberDataset, pl.DataFrame]:
+    datasets, _ = ingest_ember_with_payload(
+        project_config=project_config,
+        locations_config=locations_config,
+        source_config=source_config,
+        api_key=api_key,
+        http_client=http_client,
+    )
+
+    return datasets
+
+
+def ingest_ember_with_payload(
+    project_config: ProjectConfig,
+    locations_config: LocationsConfig,
+    source_config: EmberConfig,
+    api_key: str,
+    http_client: httpx.Client | None = None,
+) -> tuple[dict[EmberDataset, pl.DataFrame], dict[EmberDataset, bytes]]:
     datasets: dict[EmberDataset, pl.DataFrame] = {}
+    raw_payloads: dict[EmberDataset, bytes] = {}
 
     with EmberClient(
         config=source_config,
@@ -36,7 +55,12 @@ def ingest_ember(
                 dataset=dataset,
             )
 
-            response = client.fetch(dataset, params)
-            datasets[dataset] = transform_ember_response(response)
+            response, raw_payload = client.fetch_with_payload(
+                dataset,
+                params,
+            )
 
-    return datasets
+            datasets[dataset] = transform_ember_response(response)
+            raw_payloads[dataset] = raw_payload
+
+    return datasets, raw_payloads

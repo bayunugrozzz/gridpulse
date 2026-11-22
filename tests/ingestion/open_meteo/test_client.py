@@ -193,3 +193,63 @@ def test_fetch_rejects_invalid_response_schema(source_config):
                 match="response validation failed",
             ):
                 client.fetch({"latitude": 13.74})
+
+
+def test_fetch_with_payload_returns_original_response_bytes(source_config):
+    raw_payload = (
+        b'{\n'
+        b'  "latitude": 13.74,\n'
+        b'  "longitude": 100.49,\n'
+        b'  "generationtime_ms": 0.2,\n'
+        b'  "utc_offset_seconds": 25200,\n'
+        b'  "timezone": "Asia/Bangkok",\n'
+        b'  "timezone_abbreviation": "GMT+7",\n'
+        b'  "elevation": 4.0,\n'
+        b'  "daily_units": {\n'
+        b'    "time": "iso8601",\n'
+        b'    "temperature_2m_mean": "\\u00b0C",\n'
+        b'    "temperature_2m_max": "\\u00b0C",\n'
+        b'    "temperature_2m_min": "\\u00b0C",\n'
+        b'    "relative_humidity_2m_mean": "%",\n'
+        b'    "precipitation_sum": "mm",\n'
+        b'    "wind_speed_10m_max": "km/h",\n'
+        b'    "shortwave_radiation_sum": "MJ/m\\u00b2",\n'
+        b'    "weather_code": "wmo code"\n'
+        b'  },\n'
+        b'  "daily": {\n'
+        b'    "time": ["2023-01-01", "2023-01-02"],\n'
+        b'    "temperature_2m_mean": [25.0, 26.0],\n'
+        b'    "temperature_2m_max": [30.0, 31.0],\n'
+        b'    "temperature_2m_min": [22.0, 23.0],\n'
+        b'    "relative_humidity_2m_mean": [80.0, 78.0],\n'
+        b'    "precipitation_sum": [0.0, 1.2],\n'
+        b'    "wind_speed_10m_max": [12.0, 14.0],\n'
+        b'    "shortwave_radiation_sum": [18.0, 19.0],\n'
+        b'    "weather_code": [1, 2]\n'
+        b'  }\n'
+        b'}'
+    )
+
+    attempts = 0
+
+    def handler(request):
+        nonlocal attempts
+        attempts += 1
+
+        return httpx.Response(
+            200,
+            content=raw_payload,
+            headers={"Content-Type": "application/json"},
+        )
+
+    transport = httpx.MockTransport(handler)
+
+    with httpx.Client(transport=transport) as http_client:
+        with OpenMeteoClient(source_config, http_client) as client:
+            response, payload = client.fetch_with_payload(
+                {"latitude": 13.74}
+            )
+
+    assert response.timezone == "Asia/Bangkok"
+    assert payload == raw_payload
+    assert attempts == 1

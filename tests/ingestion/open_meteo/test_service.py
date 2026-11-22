@@ -1,3 +1,4 @@
+import json
 from datetime import date, timedelta
 
 import httpx
@@ -7,7 +8,10 @@ from gridpulse.config import (
     load_project_config,
     load_sources_config,
 )
-from gridpulse.ingestion.open_meteo.service import ingest_weather
+from gridpulse.ingestion.open_meteo.service import (
+    ingest_weather,
+    ingest_weather_with_payload,
+)
 
 
 def build_daily_dates(start_date: date, end_date: date) -> list[date]:
@@ -121,3 +125,60 @@ def test_ingest_weather_integrates_all_locations():
         assert params["timezone"] == matching_location.timezone
         assert params["start_date"] == project_config.analysis.start_date.isoformat()
         assert params["end_date"] == project_config.analysis.end_date.isoformat()
+
+
+def test_ingest_weather_with_payload_returns_raw_payloads():
+    project_config = load_project_config()
+    locations_config = load_locations_config()
+    sources_config = load_sources_config()
+
+    captured_requests = []
+    expected_payloads = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        captured_requests.append(request)
+
+        payload = build_api_response(request)
+        response = httpx.Response(
+            status_code=200,
+            json=payload,
+        )
+
+        matching_location = next(
+            location
+            for location in locations_config.locations
+            if location.latitude == float(request.url.params["latitude"])
+            and location.longitude == float(request.url.params["longitude"])
+        )
+
+        expected_payloads[matching_location.location_id] = response.content
+
+        return response
+
+    with httpx.Client(transport=httpx.MockTransport(handler)) as http_client:
+        df, raw_payloads = ingest_weather_with_payload(
+            project_config=project_config,
+            locations_config=locations_config,
+            source_config=sources_config.sources.open_meteo,
+            http_client=http_client,
+        )
+
+    assert len(captured_requests) == len(locations_config.locations)
+    assert df.height > 0
+
+    assert set(raw_payloads) == {
+        location.location_id for location in locations_config.locations
+    }
+
+    assert raw_payloads == expected_payloads
+
+    for location_id, raw_payload in raw_payloads.items():
+        payload = json.loads(raw_payload)
+
+        assert payload["timezone"] == next(
+            location.timezone
+            for location in locations_config.locations
+            if location.location_id == location_id
+        )
+
+        assert len(payload["daily"]["time"]) > 0

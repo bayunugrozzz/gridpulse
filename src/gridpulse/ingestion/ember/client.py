@@ -52,6 +52,14 @@ class EmberClient:
         dataset: EmberDataset,
         params: dict[str, Any],
     ) -> EmberResponse:
+        response, _ = self.fetch_with_payload(dataset, params)
+        return response
+
+    def fetch_with_payload(
+        self,
+        dataset: EmberDataset,
+        params: dict[str, Any],
+    ) -> tuple[EmberResponse, bytes]:
         endpoint = f"{str(self.config.base_url).rstrip('/')}/{dataset}/monthly"
 
         request_params = {
@@ -73,15 +81,21 @@ class EmberClient:
 
                 response.raise_for_status()
 
+                raw_payload = response.content
+
                 try:
                     payload = response.json()
                 except ValueError as exc:
                     raise EmberAPIError("Ember returned invalid JSON") from exc
 
                 try:
-                    return self._validate_response(dataset, payload)
+                    validated_response = self._validate_response(dataset, payload)
                 except ValidationError as exc:
-                    raise EmberAPIError("Ember response validation failed") from exc
+                    raise EmberAPIError(
+                        "Ember response validation failed"
+                    ) from exc
+
+                return validated_response, raw_payload
 
             except httpx.HTTPStatusError as exc:
                 status_code = exc.response.status_code

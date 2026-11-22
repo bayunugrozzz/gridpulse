@@ -270,3 +270,58 @@ def test_fetch_rejects_invalid_response_schema(
                 match="response validation failed",
             ):
                 client.fetch("carbon-intensity", {})
+
+@pytest.mark.parametrize(
+    "dataset",
+    [
+        "electricity-generation",
+        "power-sector-emissions",
+        "carbon-intensity",
+        "electricity-demand",
+    ],
+)
+def test_fetch_with_payload_returns_original_response_bytes(
+    source_config,
+    api_key,
+    dataset,
+):
+    import json
+
+    raw_payload = (
+        json.dumps(
+            build_valid_payload(dataset),
+            ensure_ascii=False,
+            indent=2,
+        ).encode("utf-8")
+    )
+
+    attempts = 0
+
+    def handler(request):
+        nonlocal attempts
+        attempts += 1
+
+        assert request.url.params["api_key"] == api_key
+        assert request.url.path.endswith(f"/{dataset}/monthly")
+
+        return httpx.Response(
+            200,
+            content=raw_payload,
+            headers={"Content-Type": "application/json"},
+        )
+
+    transport = httpx.MockTransport(handler)
+
+    with httpx.Client(transport=transport) as http_client:
+        with EmberClient(
+            source_config,
+            api_key,
+            http_client,
+        ) as client:
+            response, payload = client.fetch_with_payload(dataset, {})
+
+    assert len(response.data) == 1
+    assert response.data[0].entity_code == "AUS"
+    assert payload == raw_payload
+    assert attempts == 1
+    assert api_key.encode() not in payload

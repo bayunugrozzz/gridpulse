@@ -1,3 +1,5 @@
+import json
+
 import httpx
 
 from gridpulse.config import (
@@ -5,7 +7,10 @@ from gridpulse.config import (
     load_project_config,
     load_sources_config,
 )
-from gridpulse.ingestion.ember.service import ingest_ember
+from gridpulse.ingestion.ember.service import (
+    ingest_ember,
+    ingest_ember_with_payload,
+)
 
 
 def build_api_response(dataset: str, entity_codes: list[str]) -> dict:
@@ -168,3 +173,57 @@ def test_ingest_ember_only_processes_enabled_datasets():
     assert set(datasets) == {"carbon-intensity"}
     assert len(captured_requests) == 1
     assert captured_requests[0].endswith("/carbon-intensity/monthly")
+
+
+def test_ingest_ember_with_payload_returns_raw_payloads():
+    project_config = load_project_config()
+    locations_config = load_locations_config()
+    sources_config = load_sources_config()
+    source_config = sources_config.sources.ember
+
+    captured_requests = []
+    expected_payloads = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        dataset = request.url.path.split("/")[-2]
+        entity_codes = request.url.params["entity_code"].split(",")
+
+        captured_requests.append(dataset)
+
+        response = httpx.Response(
+            status_code=200,
+            json=build_api_response(dataset, entity_codes),
+        )
+
+        expected_payloads[dataset] = response.content
+
+        return response
+
+    with httpx.Client(transport=httpx.MockTransport(handler)) as http_client:
+        datasets, raw_payloads = ingest_ember_with_payload(
+            project_config=project_config,
+            locations_config=locations_config,
+            source_config=source_config,
+            api_key="test-api-key",
+            http_client=http_client,
+        )
+
+    expected_datasets = {
+        "electricity-generation",
+        "power-sector-emissions",
+        "carbon-intensity",
+        "electricity-demand",
+    }
+
+    assert set(datasets) == expected_datasets
+    assert set(raw_payloads) == expected_datasets
+    assert len(captured_requests) == len(expected_datasets)
+
+    for dataset, raw_payload in raw_payloads.items():
+        assert raw_payload == expected_payloads[dataset]
+        assert b"test-api-key" not in raw_payload
+
+        payload = json.loads(raw_payload)
+
+        assert len(payload["data"]) == len(locations_config.locations)
+        assert payload["data"][0]["date"] == "2025-12-01"

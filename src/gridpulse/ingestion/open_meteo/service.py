@@ -23,7 +23,24 @@ def ingest_weather(
     source_config: OpenMeteoConfig,
     http_client: httpx.Client | None = None,
 ) -> pl.DataFrame:
+    dataframe, _ = ingest_weather_with_payload(
+        project_config=project_config,
+        locations_config=locations_config,
+        source_config=source_config,
+        http_client=http_client,
+    )
+
+    return dataframe
+
+
+def ingest_weather_with_payload(
+    project_config: ProjectConfig,
+    locations_config: LocationsConfig,
+    source_config: OpenMeteoConfig,
+    http_client: httpx.Client | None = None,
+) -> tuple[pl.DataFrame, dict[str, bytes]]:
     frames: list[pl.DataFrame] = []
+    raw_payloads: dict[str, bytes] = {}
 
     with OpenMeteoClient(
         config=source_config,
@@ -36,7 +53,7 @@ def ingest_weather(
                 location=location,
             )
 
-            response = client.fetch(params)
+            response, raw_payload = client.fetch_with_payload(params)
 
             location_metadata = WeatherLocationMetadata(
                 location_id=location.location_id,
@@ -54,5 +71,6 @@ def ingest_weather(
             )
 
             frames.append(transform_weather_response(result))
+            raw_payloads[location.location_id] = raw_payload
 
-    return pl.concat(frames, how="vertical")
+    return pl.concat(frames, how="vertical"), raw_payloads
