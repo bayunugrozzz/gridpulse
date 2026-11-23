@@ -1,0 +1,111 @@
+quality:
+  enabled: true
+
+  severity:
+    schema: error
+    completeness: error
+    uniqueness: error
+    validity: error
+    timeliness: warning
+    consistency: error
+
+  completeness:
+    weather_daily:
+      required_columns:
+        - location_id
+        - city
+        - country
+        - entity_code
+        - timezone
+        - observation_date
+
+    electricity_generation:
+      required_columns:
+        - entity
+        - entity_code
+        - date
+        - series
+        - generation_twh
+        - share_of_generation_pct
+
+    power_sector_emissions:
+      required_columns:
+        - entity
+        - entity_code
+        - date
+        - series
+        - emissions_mtco2
+        - share_of_emissions_pct
+
+    carbon_intensity:
+      required_columns:
+        - entity
+        - entity_code
+        - date
+        - emissions_intensity_gco2_per_kwh
+
+    electricity_demand:
+      required_columns:
+        - entity
+        - entity_code
+        - date
+        - demand_twh
+
+  validity:
+    weather_daily:
+      temperature_2m_mean:
+        min: -90
+        max: 65
+      temperature_2m_max:
+        min: -90
+        max: 65
+      temperature_2m_min:
+        min: -90
+        max: 65
+      relative_humidity_2m_mean:
+        min: 0
+        max: 100
+      precipitation_sum:
+        min: 0
+      wind_speed_10m_max:
+        min: 0
+      shortwave_radiation_sum:
+        min: 0
+      weather_code:
+        min: 0
+        max: 99
+
+    electricity_generation:
+      generation_twh:
+        min: 0
+        exclude_when:
+          series: "Net imports"
+      share_of_generation_pct:
+        min: 0
+        max: 100
+        exclude_when:
+          series: "Net imports"
+
+    power_sector_emissions:
+      emissions_mtco2:
+        min: 0
+      share_of_emissions_pct:
+        min: 0
+        max: 100
+
+    carbon_intensity:
+      emissions_intensity_gco2_per_kwh:
+        min: 0
+
+    electricity_demand:
+      demand_twh:
+        min: 0
+
+  timeliness:
+    enforce_analysis_period: true
+    enforce_month_start: true
+
+  consistency:
+    generation_emissions:
+      enabled: true
+      compare_natural_keys: true

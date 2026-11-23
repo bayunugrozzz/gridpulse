@@ -8,7 +8,6 @@ from gridpulse.storage.minio_client import (
     MinIOStorageError,
 )
 
-from botocore.exceptions import ClientError
 
 @pytest.fixture
 def s3_client():

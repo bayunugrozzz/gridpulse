@@ -1,6 +1,18 @@
 import typer
 
 from gridpulse import __version__
+from gridpulse.pipeline.ingestion import (
+    IngestionPipeline,
+    IngestionPipelineError,
+)
+from gridpulse.quality.reporter import (
+    QualityReporter,
+    QualityReporterError,
+)
+from gridpulse.quality.validator import (
+    QualityValidator,
+    QualityValidatorError,
+)
 
 app = typer.Typer(
     name="gridpulse",
@@ -17,6 +29,57 @@ def main() -> None:
 @app.command()
 def version() -> None:
     typer.echo(f"GridPulse v{__version__}")
+
+
+@app.command()
+def ingest() -> None:
+    try:
+        result = IngestionPipeline().run()
+    except IngestionPipelineError as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(code=1) from exc
+
+    typer.echo("Ingestion completed successfully.")
+    typer.echo(f"Run ID: {result.run_id}")
+    typer.echo(f"Weather objects: {len(result.weather_objects)}")
+    typer.echo(f"Ember objects: {len(result.ember_objects)}")
+    typer.echo(f"Total Bronze objects: {result.total_objects}")
+
+
+@app.command()
+def quality() -> None:
+    try:
+        report = QualityValidator().run()
+        report_path = QualityReporter().write(report)
+    except (QualityValidatorError, QualityReporterError) as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(code=1) from exc
+
+    typer.echo("Data quality validation completed.")
+    typer.echo(f"Run ID: {report.run_id}")
+    typer.echo(f"Overall status: {report.status}")
+
+    for dataset in report.dataset_results:
+        typer.echo(
+            f"{dataset.dataset_name}: "
+            f"{dataset.status} "
+            f"({dataset.row_count} rows)"
+        )
+
+    typer.echo("")
+    typer.echo(f"Total checks: {len(report.checks)}")
+
+    for status in ("PASS", "WARN", "FAIL", "ERROR"):
+        count = sum(
+            check.status == status
+            for check in report.checks
+        )
+        typer.echo(f"{status}: {count}")
+
+    typer.echo(f"Report: {report_path}")
+
+    if report.status in ("FAIL", "ERROR"):
+        raise typer.Exit(code=1)
 
 
 if __name__ == "__main__":
