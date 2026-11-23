@@ -5,6 +5,10 @@ from gridpulse.pipeline.ingestion import (
     IngestionPipeline,
     IngestionPipelineError,
 )
+from gridpulse.pipeline.orchestrator import (
+    PipelineOrchestrator,
+    PipelineOrchestratorError,
+)
 from gridpulse.quality.reporter import (
     QualityReporter,
     QualityReporterError,
@@ -44,6 +48,34 @@ def ingest() -> None:
     typer.echo(f"Weather objects: {len(result.weather_objects)}")
     typer.echo(f"Ember objects: {len(result.ember_objects)}")
     typer.echo(f"Total Bronze objects: {result.total_objects}")
+
+
+@app.command()
+def run() -> None:
+    try:
+        result = PipelineOrchestrator().run()
+    except PipelineOrchestratorError as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(code=1) from exc
+
+    typer.echo("GridPulse pipeline completed successfully.")
+    typer.echo(f"Run ID: {result.run_id}")
+    typer.echo("")
+    typer.echo("Ingestion")
+    typer.echo(f"Bronze objects: {result.bronze_object_count}")
+    typer.echo("")
+    typer.echo("Silver")
+    typer.echo(f"Datasets processed: {result.silver_dataset_count}")
+    typer.echo(f"Total rows: {result.total_rows}")
+
+    for dataset_name, dataset in result.silver_result.datasets.items():
+        typer.echo(f"{dataset_name}: {dataset.row_count} rows")
+
+    typer.echo("")
+    typer.echo("Watermarks")
+
+    for state_key, watermark in sorted(result.watermarks.items()):
+        typer.echo(f"{state_key}: {watermark}")
 
 
 @app.command()

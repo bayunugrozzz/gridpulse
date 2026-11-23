@@ -15,18 +15,21 @@ from gridpulse.ingestion.open_meteo.request import build_request_params
 from gridpulse.ingestion.open_meteo.transformer import (
     transform_weather_response,
 )
+from gridpulse.pipeline.date_range import DateRange
 
 
 def ingest_weather(
     project_config: ProjectConfig,
     locations_config: LocationsConfig,
     source_config: OpenMeteoConfig,
+    date_range: DateRange | None = None,
     http_client: httpx.Client | None = None,
 ) -> pl.DataFrame:
     dataframe, _ = ingest_weather_with_payload(
         project_config=project_config,
         locations_config=locations_config,
         source_config=source_config,
+        date_range=date_range,
         http_client=http_client,
     )
 
@@ -37,6 +40,7 @@ def ingest_weather_with_payload(
     project_config: ProjectConfig,
     locations_config: LocationsConfig,
     source_config: OpenMeteoConfig,
+    date_range: DateRange | None = None,
     http_client: httpx.Client | None = None,
 ) -> tuple[pl.DataFrame, dict[str, bytes]]:
     frames: list[pl.DataFrame] = []
@@ -51,6 +55,7 @@ def ingest_weather_with_payload(
                 source_config=source_config,
                 project_config=project_config,
                 location=location,
+                date_range=date_range,
             )
 
             response, raw_payload = client.fetch_with_payload(params)

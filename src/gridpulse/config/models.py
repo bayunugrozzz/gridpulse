@@ -166,6 +166,13 @@ class EmberConfig(BaseModel):
             raise ValueError("datasets must contain unique values")
         return value
 
+class IncrementalConfig(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    enabled: bool = True
+    open_meteo_lookback_days: int = Field(default=7, ge=1)
+    ember_lookback_months: int = Field(default=3, ge=1)
+
 
 class SourceDefinitions(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
@@ -178,3 +185,6 @@ class SourcesConfig(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
     sources: SourceDefinitions
+    incremental: IncrementalConfig = Field(
+        default_factory=IncrementalConfig
+    )

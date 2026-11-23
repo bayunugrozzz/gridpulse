@@ -24,3 +24,8 @@ sources:
       - power-sector-emissions
       - carbon-intensity
       - electricity-demand
+
+incremental:
+  enabled: true
+  open_meteo_lookback_days: 7
+  ember_lookback_months: 3

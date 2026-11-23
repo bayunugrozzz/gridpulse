@@ -7,8 +7,10 @@ from gridpulse.config import (
     load_project_config,
     load_sources_config,
 )
+from gridpulse.ingestion.ember.models import EmberDataset
 from gridpulse.ingestion.ember.service import ingest_ember_with_payload
 from gridpulse.ingestion.open_meteo.service import ingest_weather_with_payload
+from gridpulse.pipeline.date_range import DateRange
 from gridpulse.storage.bronze import BronzeStorageService
 from gridpulse.storage.models import StoredObject
 
@@ -35,7 +37,12 @@ class IngestionPipeline:
     ) -> None:
         self.storage = storage or BronzeStorageService()
 
-    def run(self) -> IngestionRunResult:
+    def run(
+        self,
+        run_id: str | None = None,
+        weather_date_range: DateRange | None = None,
+        ember_date_ranges: dict[EmberDataset, DateRange] | None = None,
+    ) -> IngestionRunResult:
         settings = get_settings()
 
         if settings.ember_api_key is None:
@@ -47,20 +54,37 @@ class IngestionPipeline:
         locations_config = load_locations_config()
         sources_config = load_sources_config()
 
-        run_id = uuid4().hex
+        run_id = run_id or uuid4().hex
+
+        if not run_id.strip():
+            raise IngestionPipelineError("run_id must not be empty")
 
         try:
+            weather_kwargs = {
+                "project_config": project_config,
+                "locations_config": locations_config,
+                "source_config": sources_config.sources.open_meteo,
+            }
+
+            if weather_date_range is not None:
+                weather_kwargs["date_range"] = weather_date_range
+
             _, weather_payloads = ingest_weather_with_payload(
-                project_config=project_config,
-                locations_config=locations_config,
-                source_config=sources_config.sources.open_meteo,
+                **weather_kwargs
             )
 
+            ember_kwargs = {
+                "project_config": project_config,
+                "locations_config": locations_config,
+                "source_config": sources_config.sources.ember,
+                "api_key": settings.ember_api_key.get_secret_value(),
+            }
+
+            if ember_date_ranges is not None:
+                ember_kwargs["date_ranges"] = ember_date_ranges
+
             _, ember_payloads = ingest_ember_with_payload(
-                project_config=project_config,
-                locations_config=locations_config,
-                source_config=sources_config.sources.ember,
-                api_key=settings.ember_api_key.get_secret_value(),
+                **ember_kwargs
             )
 
             weather_objects = self.storage.store_weather(

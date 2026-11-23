@@ -4,6 +4,7 @@ from gridpulse.config.models import (
     ProjectConfig,
 )
 from gridpulse.ingestion.ember.models import EmberDataset
+from gridpulse.pipeline.date_range import DateRange
 
 
 def build_request_params(
@@ -11,6 +12,7 @@ def build_request_params(
     project_config: ProjectConfig,
     locations_config: LocationsConfig,
     dataset: EmberDataset,
+    date_range: DateRange | None = None,
 ) -> dict[str, str]:
     if dataset not in source_config.datasets:
         raise ValueError(f"Dataset {dataset!r} is not enabled in Ember configuration")
@@ -19,10 +21,21 @@ def build_request_params(
         location.entity_code for location in locations_config.locations
     )
 
+    start_date = (
+        date_range.start_date
+        if date_range is not None
+        else project_config.analysis.start_date
+    )
+    end_date = (
+        date_range.end_date
+        if date_range is not None
+        else project_config.analysis.end_date
+    )
+
     params = {
         "entity_code": entity_codes,
-        "start_date": project_config.analysis.start_date.isoformat(),
-        "end_date": project_config.analysis.end_date.isoformat(),
+        "start_date": start_date.isoformat(),
+        "end_date": end_date.isoformat(),
     }
 
     if dataset in {
