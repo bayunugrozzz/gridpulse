@@ -33,6 +33,7 @@ services:
       - ./data:/app/data
       - ./logs:/app/logs
       - ./reports:/app/reports
+      - ./dbt:/app/dbt
     profiles:
       - app
 

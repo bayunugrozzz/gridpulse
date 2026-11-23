@@ -1,0 +1,77 @@
+version: 2
+
+models:
+  - name: stg_weather_daily
+    description: >
+      Clean staging projection of daily city-level weather observations
+      from the Silver layer. One row per location and observation date.
+    columns:
+      - name: location_id
+        description: Unique identifier for the monitored city.
+      - name: entity_code
+        description: Three-letter country code.
+      - name: observation_date
+        description: Local observation date for the location.
+      - name: timezone
+        description: IANA timezone of the monitored city.
+      - name: weather_code
+        description: WMO weather interpretation code. Categorical, not numeric measurement.
+
+  - name: stg_electricity_generation
+    description: >
+      Clean staging projection of monthly electricity generation by country
+      and energy source. Aggregate series are retained at staging level.
+    columns:
+      - name: entity_code
+        description: Three-letter country code.
+      - name: date
+        description: Month represented by the first day of the month.
+      - name: series
+        description: Electricity generation source or series name.
+      - name: is_aggregate_series
+        description: Indicates whether the series is an aggregate.
+      - name: generation_twh
+        description: Electricity generation in terawatt-hours.
+      - name: share_of_generation_pct
+        description: Share of the series in total electricity generation, percent.
+
+  - name: stg_power_sector_emissions
+    description: >
+      Clean staging projection of monthly power-sector emissions by country
+      and energy source. Aggregate series are retained at staging level.
+    columns:
+      - name: entity_code
+        description: Three-letter country code.
+      - name: date
+        description: Month represented by the first day of the month.
+      - name: series
+        description: Electricity generation source or series name.
+      - name: is_aggregate_series
+        description: Indicates whether the series is an aggregate.
+      - name: emissions_mtco2
+        description: Power-sector emissions in million tonnes of CO2.
+      - name: share_of_emissions_pct
+        description: Share of the series in total power-sector emissions, percent.
+
+  - name: stg_carbon_intensity
+    description: >
+      Clean staging projection of monthly power-sector carbon intensity
+      by country.
+    columns:
+      - name: entity_code
+        description: Three-letter country code.
+      - name: date
+        description: Month represented by the first day of the month.
+      - name: emissions_intensity_gco2_per_kwh
+        description: Carbon intensity in grams of CO2 per kilowatt-hour.
+
+  - name: stg_electricity_demand
+    description: >
+      Clean staging projection of monthly electricity demand by country.
+    columns:
+      - name: entity_code
+        description: Three-letter country code.
+      - name: date
+        description: Month represented by the first day of the month.
+      - name: demand_twh
+        description: Electricity demand in terawatt-hours.

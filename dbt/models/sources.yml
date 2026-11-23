@@ -1,0 +1,31 @@
+version: 2
+
+sources:
+  - name: silver
+    description: Canonical Silver datasets stored as partitioned Parquet files.
+
+    tables:
+      - name: weather_daily
+        description: Daily city-level weather observations.
+        config:
+          external_location: "read_parquet('/app/data/silver/weather_daily/year=*/*.parquet', hive_partitioning = true)"
+
+      - name: electricity_generation
+        description: Monthly electricity generation by country and energy source.
+        config:
+          external_location: "read_parquet('/app/data/silver/electricity_generation/year=*/*.parquet', hive_partitioning = true)"
+
+      - name: power_sector_emissions
+        description: Monthly power-sector emissions by country and energy source.
+        config:
+          external_location: "read_parquet('/app/data/silver/power_sector_emissions/year=*/*.parquet', hive_partitioning = true)"
+
+      - name: carbon_intensity
+        description: Monthly power-sector carbon intensity by country.
+        config:
+          external_location: "read_parquet('/app/data/silver/carbon_intensity/year=*/*.parquet', hive_partitioning = true)"
+
+      - name: electricity_demand
+        description: Monthly electricity demand by country.
+        config:
+          external_location: "read_parquet('/app/data/silver/electricity_demand/year=*/*.parquet', hive_partitioning = true)"

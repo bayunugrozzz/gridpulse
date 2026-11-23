@@ -1,0 +1,83 @@
+version: 2
+
+models:
+  - name: int_weather_monthly
+    description: >
+      Monthly aggregation of daily weather observations at city level.
+      One row per location and month. Weather code is excluded because
+      it is categorical and should not be averaged.
+    columns:
+      - name: location_id
+        description: Unique identifier for the monitored city.
+      - name: entity_code
+        description: Three-letter country code.
+      - name: month
+        description: First day of the calendar month.
+      - name: observation_days
+        description: Number of daily weather observations in the month.
+      - name: avg_temperature_2m_mean
+        description: Average of daily mean temperatures in degrees Celsius.
+      - name: max_temperature_2m_max
+        description: Maximum daily maximum temperature in degrees Celsius.
+      - name: min_temperature_2m_min
+        description: Minimum daily minimum temperature in degrees Celsius.
+      - name: total_precipitation_sum
+        description: Total monthly precipitation in millimeters.
+      - name: total_shortwave_radiation_sum
+        description: Total monthly shortwave radiation in megajoules per square meter.
+
+  - name: int_electricity_generation_monthly
+    description: >
+      Monthly electricity generation metrics at country level.
+      Aggregate series are excluded. Net imports are reported separately
+      and excluded from total generation.
+    columns:
+      - name: entity_code
+        description: Three-letter country code.
+      - name: month
+        description: First day of the calendar month.
+      - name: total_generation_twh
+        description: Total generation excluding Net imports, in terawatt-hours.
+      - name: net_imports_twh
+        description: Net imports in terawatt-hours, when available.
+      - name: generation_series_count
+        description: Number of non-aggregate generation series excluding Net imports.
+      - name: net_imports_series_count
+        description: Number of Net imports series.
+      - name: aggregate_series_count
+        description: Number of aggregate series included in the source rows.
+
+  - name: int_power_sector_emissions_monthly
+    description: >
+      Monthly power-sector emissions metrics at country level.
+      Aggregate series are excluded. Net imports are reported separately
+      and excluded from total emissions.
+    columns:
+      - name: entity_code
+        description: Three-letter country code.
+      - name: month
+        description: First day of the calendar month.
+      - name: total_emissions_mtco2
+        description: Total emissions excluding Net imports, in million tonnes of CO2.
+      - name: net_imports_emissions_mtco2
+        description: Emissions associated with Net imports series, when available.
+      - name: emissions_series_count
+        description: Number of non-aggregate emissions series excluding Net imports.
+      - name: net_imports_series_count
+        description: Number of Net imports emissions series.
+      - name: aggregate_series_count
+        description: Number of aggregate series included in the source rows.
+
+  - name: int_electricity_metrics_monthly
+    description: >
+      Monthly country-level electricity metrics combining carbon intensity
+      and electricity demand on entity code and month.
+    columns:
+      - name: entity_code
+        description: Three-letter country code.
+      - name: month
+        description: First day of the calendar month.
+      - name: emissions_intensity_gco2_per_kwh
+        description: Carbon intensity in grams of CO2 per kilowatt-hour.
+      - name: demand_twh
+        description: Electricity demand in terawatt-hours.
