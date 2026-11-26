@@ -37,5 +37,24 @@ services:
     profiles:
       - app
 
+  metabase:
+    image: ghcr.io/motherduckdb/metabase-duckdb:0.63.17-duckdb1.5.6.0
+    container_name: gridpulse-metabase
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      JAVA_OPTS: "-Xmx1g"
+      JAVA_TIMEZONE: Asia/Jakarta
+      MB_DB_FILE: /metabase.db/metabase.db
+    volumes:
+      - metabase_data:/metabase.db
+      - ./data/gold:/warehouse:ro
+    mem_limit: 1536m
+    cpus: 1.0
+    restart: unless-stopped
+    profiles:
+      - dashboard
+
 volumes:
   minio_data:
+  metabase_data:
